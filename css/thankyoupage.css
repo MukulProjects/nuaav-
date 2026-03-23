@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  background-color: #0b0f19;
+  color: #fff;
+}
+.product {
+  font-size: 100px;
+}
+.contacting {
+  margin-top: 8rem;
+}
+.Agentic {
+  color: #999999;
+}
+.scroll-btn {
+  background: transparent;
+  border: 1px solid #0b0f19;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.demo-btn {
+  background: transparent;
+  border: 1px solid #b8babc;
+  padding: 16px 40px;
+  border-radius: 35px;
+  color: white;
+  font-size: 20px;
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 992px) {
+  .product {
+    font-size: 70px;
+  }
+
+  .scroll-btn {
+    padding: 10px 22px;
+    font-size: 16px;
+  }
+
+  .demo-btn {
+    padding: 14px 30px;
+    font-size: 18px;
+  }
+  .hide-mobile {
+    display: none;
+  }
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+  .product {
+    font-size: 34px;
+  }
+
+  .scroll-btn {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+
+  .demo-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+  }
+  .hide-mobile {
+    display: none;
+  }
+  .font-small {
+    font-size: 10px;
+  }
+  .mobile-hide {
+    display: none;
+  }
+}
+
+/* ===== SMALL MOBILE ===== */
+
+@media (max-width: 480px) {
+  .product {
+    font-size: 34px;
+    margin-left: 30px;
+  }
+
+  .scroll-btn {
+    padding: 8px 18px;
+    font-size: 14px;
+    margin-left: 30px;
+  }
+
+  .demo-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+    margin-left: 30px;
+  }
+  .hide-mobile {
+    display: none;
+  }
+  .font-small {
+    font-size: 10px;
+    margin-left: 30px;
+    width: 50%;
+  }
+  .mobile-hide {
+    display: none;
+  }
+}

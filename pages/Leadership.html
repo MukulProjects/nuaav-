@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>nuaav</title>
+    <link rel="stylesheet" href="../css/Leadership.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <!-- ======header start======= -->
+    <div id="header"></div>
+    <script>
+      fetch("../header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+    </script>
+    <!-- ====header end======== -->
+
+    <div class="container-fluid">
+      <div class="row leadership mx-2">
+        <h5 class="text-center mt-5 mb-5">Leadership Board Members</h5>
+
+        <div class="col leader-card">
+          <img src="../nuaavpic/umesh.png" class="img-fluid" />
+          <h1>Umesh Wason</h1>
+          <h6 class="text-uppercase">Founder</h6>
+
+          <ul class="text-start">
+            <h5>
+              <li>
+                Founder & President of nuaav with 20+ years of IT Leadership
+                experience.
+              </li>
+            </h5>
+            <h5>
+              <li>
+                Engineering-driven visionary focused on innovation and digital
+                transformation.
+              </li>
+            </h5>
+            <h5>
+              <li>
+                Passionate about empowering businesses with client-centric
+                technology solutions.
+              </li>
+            </h5>
+            <h5>
+              <li>
+                Army-rooted values of discipline and inclusivity, backed by an
+                MBA from Symbiosis, Pune.
+              </li>
+            </h5>
+          </ul>
+        </div>
+
+        <div class="col leader-card">
+          <img src="../nuaavpic/suda suvarna.png" class="img-fluid" />
+          <h1>Suda Suvarna</h1>
+          <h6 class="">Chief Executive Officer</h6>
+        </div>
+
+        <div class="col leader-card">
+          <img src="../nuaavpic/kapil gulati.png" class="img-fluid" />
+          <h1>Kapil Gulati</h1>
+          <h6 class="">Chief Solutions Officer</h6>
+        </div>
+      </div>
+
+      <div class="row mx-2 mb-5">
+        <div class="col leader-card">
+          <img src="../nuaavpic/gaurav gupta.png" class="img-fluid" />
+          <h1>Gaurav Gupta</h1>
+          <h6 class="">Chief Technology Officer</h6>
+        </div>
+
+        <div class="col leader-card">
+          <img src="../nuaavpic/saurabh singh.png" class="img-fluid" />
+          <h1>Saurabh Singh</h1>
+          <h6 class="">Director of Engineering</h6>
+        </div>
+
+        <div class="col leader-card">
+          <img src="../nuaavpic/vineet rao.png" class="img-fluid" />
+          <h1>Vineet Rao</h1>
+          <h6 class="">Advisory Board</h6>
+        </div>
+      </div>
+    </div>
+
+    <!-- <footer    /footer> -->
+    <div id="footer"></div>
+    <script>
+      function loadComponent(id, file) {
+        fetch(file)
+          .then((res) => res.text())
+          .then((data) => {
+            document.getElementById(id).innerHTML = data;
+          });
+      }
+      loadComponent("footer", "../footer.html");
+      //    <!-- <footer  end   /footer> -->
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>

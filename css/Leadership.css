@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  background-color: #0b0f19;
+  color: #fff;
+}
+
+/* Leader Card */
+.leader-card {
+  margin: 15px;
+  padding: 20px;
+  border-radius: 30px;
+}
+
+/* Tag */
+.leader-card h6 {
+  display: inline-block;
+  border: 2px solid #6c757d;
+  color: #6c757d;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* List */
+.leader-card ul {
+  color: #b0b0b0;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+.leader-card li {
+  font-size: 18px;
+}
+
+/* Image */
+.leader-card img {
+  width: 100%;
+  max-width: 430px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.leadership {
+  margin-top: 7rem;
+}
+
+/* ---------- Responsive ---------- */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .leader-card {
+    padding: 18px;
+    border-radius: 25px;
+  }
+
+  .leader-card img {
+    max-width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .leader-card {
+    padding: 15px;
+    margin: 10px;
+  }
+
+  .leader-card h6 {
+    font-size: 13px;
+    padding: 5px 12px;
+  }
+
+  .leader-card ul {
+    font-size: 14px;
+  }
+  .mobile-hide {
+    display: none;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .leader-card {
+    padding: 12px;
+    border-radius: 20px;
+  }
+
+  .leader-card h6 {
+    font-size: 12px;
+  }
+
+  .leader-card ul {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .mobile-hide {
+    display: none;
+  }
+}

@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>nuaav</title>
+
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/service4.css" />
+  </head>
+
+  <body>
+    <!-- ======header start======= -->
+    <div id="header"></div>
+
+    <script>
+      fetch("../header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+
+      function scrollDown() {
+        document.getElementById("next-section").scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+    </script>
+    <!-- ======header end======= -->
+    <!-- Choose us sec- start -->
+    <div class="container py-5">
+      <div class="row align-items-center justify-content-between">
+        <!-- Left Side -->
+        <div class="col-md-8 lh-sm">
+          <h1 class="product">
+            <span class="text-info">Agentic Data</span><br />Platform Unified
+            customer Intelligence
+          </h1>
+
+          <button class="scroll-btn mt-4" onclick="scrollDown()"></button>
+        </div>
+
+        <!-- Right Side -->
+        <div class="col-md-4 mt-5">
+          <h4 class="ouragentic lh-lg mt-5">
+            Our Agentic team builds intelligent customer data platforms that
+            unify, analyze, and activate your customer data in real-time.
+          </h4>
+
+          <a href="#">
+            <button class="demo-btn mt-3">Book a Demo</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container py-5">
+      <div class="row">
+        <div class="col">
+          <h5 class="text-uppercase text-info py-5">Why Choose Us?</h5>
+
+          <h1 class="big-heading">
+            What Sets our<br />
+            agentic Data <br />Platform apart
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/AI Assisted.png" class="card-icon" alt="" />
+              <h3 class="my-5">AI-Native Architecture</h3>
+              <p class="mb-4">
+                Built with AI agents that autonomously manage data quality and
+                activation
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/faster.png" class="card-icon" alt="" />
+              <h3 class="my-5">Real-Time Processing</h3>
+              <p class="mb-4">
+                Sub-second data ingestion and activation for instant
+                personalization
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/langchain.png" class="card-icon" alt="" />
+              <h3 class="my-5">Zero-Copy Integration</h3>
+              <p class="mb-4">
+                Connect to your data warehouse without moving data
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/business.png" class="card-icon" alt="" />
+              <h3 class="my-5">Predictive Audiences</h3>
+              <p class="mb-4">
+                AI-powered audience creation that predicts customer behavior
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Choose us sec- end -->
+    <!-- Deliever section start -->
+    <div class="container py-5">
+      <div class="row">
+        <div class="col">
+          <h5 class="text-uppercase text-info py-5">what we deliever</h5>
+
+          <h1 class="big-heading">
+            comprehensive CDP services powered by<br />
+            our expert team
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/CIDC.png" class="card-icon" alt="" />
+              <h3 class="my-4">Data Unification</h3>
+              <p class="mb-4">
+                Consolidate customer data from 200+ sources into unified
+                profiles with intelligent identity resolution.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/tensorflow.png" class="card-icon" alt="" />
+              <h3 class="my-5">AI-Powered Enrichment</h3>
+              <p class="mb-4">
+                Automatically enrich profiles with behavioral insights and
+                predictive scores.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/smart.png" class="card-icon" alt="" />
+              <h3 class="my-5">Smart Segmentation</h3>
+              <p class="mb-4">
+                Create dynamic audiences using natural language queries.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/activation.png" class="card-icon" alt="" />
+              <h3 class="my-5">Activation Engine</h3>
+              <p class="mb-4">
+                Push unified data to marketing and sales tools in real-time.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/scikit.png" class="card-icon" alt="" />
+              <h3 class="my-5">Journey Analytics</h3>
+              <p class="mb-4">
+                Visualize complete customer journeys with AI-generated insights.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/responsible.png" class="card-icon" alt="" />
+              <h3 class="my-5">Privacy & Compliance</h3>
+              <p class="mb-4">
+                Built-in GDPR, CCPA, and HIPAA compliance automation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Deliever section start -->
+
+    <!-- Technology stack start -->
+
+    <div class="container py-5">
+      <div class="row">
+        <div class="col">
+          <h5 class="text-uppercase text-info py-5">technology stack</h5>
+
+          <h1 class="big-heading">
+            Enterprise-grade technologies for<br />
+            your CDP
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/snowflake.png" class="card-icon" alt="" />
+              <h3 class="my-5">Snowflake</h3>
+              <p class="mb-4">Cloud Data Warehouse</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/MLflow.png" class="card-icon" alt="" />
+              <h3 class="my-5">Databricks</h3>
+              <p class="mb-5">Lakehouse Platform</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/dbt.png" class="card-icon" alt="" />
+              <h3 class="my-5">dbt</h3>
+              <p class="mb-4">Data Transformation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img
+                src="../nuaavpic/data wearhouse.png"
+                class="card-icon"
+                alt=""
+              />
+              <h3 class="my-5">Dreamio</h3>
+              <p class="mb-4">Data Lakehouse Platform</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/hightouch.png" class="card-icon" alt="" />
+              <h3 class="my-5">hightouch</h3>
+              <p class="mb-4">Reverse ETL</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/predictive.png" class="card-icon" alt="" />
+              <h3 class="my-5">Amplitude</h3>
+              <p class="mb-4">product Analysis</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/fivetran.png" class="card-icon" alt="" />
+              <h3 class="my-5">Fivetran / Airbyte</h3>
+              <p class="mb-4">Data Integration</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card feature-card">
+              <img src="../nuaavpic/AWS.png" class="card-icon" alt="" />
+              <h3 class="my-5">AWS / Azure / GCP</h3>
+              <p class="mb-4">Cloud Infrastructure</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Technology stack end -->
+
+    <!--industry solutions start  -->
+
+    <div class="container py-5">
+      <div class="row">
+        <div class="col">
+          <h5 class="text-uppercase text-info py-5">industry solutions</h5>
+
+          <h1 class="big-heading">
+            Domain-specific ML solutions built for scale and compliance
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card service-card">
+              <img src="../nuaavpic/Legal tech.png" class="card-icon" alt="" />
+              <h1 class="my-5">Legal</h1>
+              <h5 class="mb-4">NLP for contract analysis and case</h5>
+              <p class="mb-4">
+                ✓ Contract Intelligence<br />
+                ✓ Case Outcome Prediction<br />
+                ✓ Document Classification
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card service-card">
+              <img src="../nuaavpic/Fine Tech.png" class="card-icon" alt="" />
+              <h1 class="my-5">Finance</h1>
+              <h5 class="mb-4">
+                Fraud detection, credit risk, algorithmic trading
+              </h5>
+              <p class="mb-4">
+                ✓ Fraud Detection Models<br />
+                ✓ Credit Risk Scoring<br />
+                ✓ Churn Prediction
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card service-card">
+              <img src="../nuaavpic/Health Tech.png" class="card-icon" alt="" />
+              <h1 class="my-5">Healthcare</h1>
+              <h5 class="mb-4">
+                Clinical decision support and medical imaging
+              </h5>
+              <p class="mb-4">
+                ✓ Readmission Prediction<br />
+                ✓ Medical Image Analysis <br />✓ Drug Interaction Detection
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Card 4 -->
+          <div class="col-md-4">
+            <div class="card service-card">
+              <img src="../nuaavpic/Gov Tech.png" class="card-icon" alt="" />
+              <h1 class="my-5">Government</h1>
+              <h5 class="mb-4">Predictive analytics for public safety</h5>
+              <p class="mb-4">
+                ✓ Resource Optimization<br />
+                ✓ Fraud Detection<br />
+                ✓ Predictive Analysis
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--industry solutions end  -->
+
+    <div class="container mt-5">
+      <div class="row align-items-center mt-5 g-5">
+        <div class="col-md-5">
+          <h4 class="text-info">Case Studies</h4>
+          <h1 class="Accelerate">Real results from our CDP implementations</h1>
+        </div>
+      </div>
+    </div>
+
+    <section class="blog-section py-5">
+      <div class="container my-5">
+        <div class="row align-items-stretch g-5">
+          <!-- Image -->
+          <div class="col-md-5">
+            <img src="../nuaavpic/MVP.png" class="img-fluid blog-img" />
+          </div>
+
+          <!-- Content -->
+          <div class="col-md-7 d-flex flex-column justify-content-between">
+            <div>
+              <h1 class="blog-title">
+                Heakthcare provider unifies 15M+ Records
+              </h1>
+
+              <p class="blog-desc">
+                Consolidated records across 200 facilitiesfor personalized care.
+              </p>
+            </div>
+
+            <div class="blog-meta mt-auto d-flex align-items-center">
+              <span class="date">Jan 11, 2023</span>
+
+              <span class="tag ms-3">Healthcare</span>
+
+              <a href="#" class="read-more ms-auto"> Read more → </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="blog-section py-5">
+      <div class="container my-5">
+        <div class="row align-items-stretch g-5">
+          <!-- Image -->
+          <div class="col-md-5">
+            <img src="../nuaavpic/bank.png" class="img-fluid blog-img" />
+          </div>
+
+          <!-- Content -->
+          <div class="col-md-7 d-flex flex-column justify-content-between">
+            <div>
+              <h1 class="blog-title">Regional Bank Achieves 360 View</h1>
+
+              <p class="blog-desc">
+                Real-Time CDP integrating core banking and CRM data.
+              </p>
+            </div>
+
+            <div class="blog-meta mt-auto d-flex align-items-center">
+              <span class="date">Jan 10, 2023</span>
+
+              <span class="tag ms-3">Financial Services</span>
+
+              <a href="#" class="read-more ms-auto"> Read more → </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+
+    <div class="container py-5">
+      <div class="row align-items-stretch">
+        <!-- FORM -->
+        <div class="col-lg-8 d-flex">
+          <div class="contact-form p-5 w-100">
+            <h1 class="text-start fw-bold mb-4">
+              READY TO TAKE THE NEXT STEP ?<br />
+              <span>CONTACT US</span>
+            </h1>
+
+            <form>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label class="form-label">First Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter first name"
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label class="form-label">Last Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter last name"
+                  />
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter email"
+                />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Phone Number</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  placeholder="Enter phone number"
+                />
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  rows="4"
+                  placeholder="Write your message"
+                ></textarea>
+              </div>
+
+              <div class="text-start">
+                <button type="submit" class="btn submit-btn px-5">
+                  Submit
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- IMAGE -->
+        <div class="col-lg-4">
+          <img
+            src="../nuaavpic/contact-form.jpg "
+            class="img-fluid form-img"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <!-- ===== footer ===== -->
+    <div id="footer"></div>
+
+    <script>
+      function loadComponent(id, file) {
+        fetch(file)
+          .then((res) => res.text())
+          .then((data) => {
+            document.getElementById(id).innerHTML = data;
+          });
+      }
+
+      loadComponent("footer", "../footer.html");
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>nuaav</title>
+    <link rel="stylesheet" href="../css/jobdescriptionpage5.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <!-- header start -->
+    <div id="header"></div>
+    <script>
+      fetch("../header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+    </script>
+    <!-- header end -->
+    <section class="job-details-section">
+      <div class="container">
+        <div class="job-header mt-5">
+          <div>
+            <span class="job-type">Full-Time</span>
+            <h1>Senior AI/ML</h1>
+
+            <div class="job-tags">
+              <span>Hybrid, Noida, India</span>
+            </div>
+
+            <p class="tech-stack">
+              Generative AI OR Agentic AI, Azure OR LangChain OR HuggingFace OR
+              TensorFlow OR PyTorch OR Scikit-learn OR pandas OR NumPy, OpenAI
+              OR Python OR Large Language Models OR Azure AI OR or GCP Vertex AI
+              OR NLP
+            </p>
+          </div>
+
+          <div class="mt-5">
+            <a href="#" class="apply-btn">Apply Now</a>
+          </div>
+        </div>
+
+        <div class="job-content">
+          <h4>Role Overview</h4>
+          <p>
+            Seeking an experienced AI/ML Developer to design, develop, and
+            deploy machine learning models and AI-driven solutions that solve
+            complex business challenges. The role involves collaborating with
+            cross-functional teams, building scalable ML pipelines, and
+            integrating AI capabilities into real-world applications.
+          </p>
+
+          <h4>Key Responsibilities</h4>
+          <p>
+            Develop, train, and optimize supervised and unsupervised machine
+            learning models for classification, regression, NLP, and generative
+            AI tasks. Build end-to-end ML pipelines covering data ingestion,
+            preprocessing, model training, evaluation, and deployment. Implement
+            NLP, computer vision, and predictive modeling solutions using Python
+            frameworks such as TensorFlow, PyTorch, and Hugging Face. Integrate
+            Large Language Models (LLMs) and generative AI workflows leveraging
+            tools like LangChain, GPT or similar frameworks. Collaborate with
+            data engineers, software developers, and product teams to embed AI
+            models into production systems and ensure scalability and
+            reliability. Conduct data analysis and visualization using libraries
+            such as Pandas, NumPy, Matplotlib, and tools like Power BI or
+            Tableau to inform model improvements. Work on cloud AI services such
+            as AWS SageMaker, Azure AI, GCP Vertex AI for scalable model
+            deployment and monitoring. Stay updated with the latest AI/ML trends
+            and technologies and actively contribute to AI-driven innovation.
+          </p>
+
+          <h4>Required Skills</h4>
+          <p>
+            Proficiency in Python programming and libraries like TensorFlow,
+            PyTorch, Scikit-learn, Pandas, NumPy. Strong foundation in machine
+            learning including supervised, unsupervised learning, and deep
+            learning models (CNNs, RNNs, Transformers). Experience with Large
+            Language Models (LLMs) and generative AI techniques, including
+            prompt engineering. Data handling skills: data acquisition,
+            cleaning, preprocessing, and analysis with SQL/NoSQL databases.
+            Ability to build and deploy scalable ML pipelines and perform model
+            evaluation using metrics like accuracy, precision, F1 score.
+            Familiarity with cloud AI/ML platforms such as AWS SageMaker, Azure
+            AI, or GCP Vertex AI for scalable deployment. Basic knowledge of
+            containerization (Docker) and CICD pipelines for model deployment.
+            Data visualization and reporting skills using tools/libraries like
+            Matplotlib, Power BI, or Tableau. Required Skills & Qualifications:
+            3 to 8 years of hands-on experience in AI/ML development and
+            deployment. Strong programming skills in Python and experience with
+            ML/DL libraries (TensorFlow, PyTorch, Scikit-learn). Experience with
+            NLP, generative AI, and Large Language Models (e.g., GPT,
+            LangChain). Familiarity with cloud platforms (AWS, Azure, GCP) for
+            AI/ML workflows. Solid understanding of data preprocessing,
+            statistical analysis, and model evaluation techniques. Knowledge of
+            database systems including SQL and NoSQL variants. Exposure to MLOps
+            practices including CICD pipelines, containerization (Docker), and
+            orchestration (Kubernetes) is a plus. Bachelor’s or Master’s degree
+            in Computer Science, Artificial Intelligence, Data Science, or
+            related field.
+          </p>
+          <h4>Tools / Tech Stack</h4>
+          <p>
+            Education - B.E./B.Tech/M.Tech/MCA in Computer Science, Information
+            Technology, or a related field
+          </p>
+
+          <h4>Shift / Timing</h4>
+          <p>Regular</p>
+
+          <h4>Experience Range</h4>
+          <p>2 – 4 yrs</p>
+
+          <h4>Open Positions</h4>
+          <p>2</p>
+
+          <a href="#" class="apply-btn bottom-btn">Apply Now</a>
+        </div>
+      </div>
+    </section>
+    <!-- <footer    /start> -->
+    <div id="footer"></div>
+    <script>
+      function loadComponent(id, file) {
+        fetch(file)
+          .then((res) => res.text())
+          .then((data) => {
+            document.getElementById(id).innerHTML = data;
+          });
+      }
+      //    <!-- <footer    /end> -->
+
+      loadComponent("footer", "../footer.html");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>

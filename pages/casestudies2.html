@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>nuaav</title>
+    <link rel="stylesheet" href="../css/casestudies2.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <!-- header start -->
+    <div id="header"></div>
+    <script>
+      fetch("../header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+    </script>
+    <!-- header end -->
+
+    <div class="container py-5">
+      <div class="row unified align-items-center justify-content-between">
+        <!-- Left Side -->
+        <div class="col-md-6 lh-sm">
+          <h1 class="product">
+            <span class="text-info">Unified</span><br />Financial Managenment
+          </h1>
+
+          <button class="scroll mt-4" onclick="scrollDown()"></button>
+        </div>
+
+        <!-- Right Side -->
+        <div class="col-md-4 mt-5">
+          <h4 class="font-color lh-lg mt-5">
+            Empowering data analysis with enhanced security and 2.5X reporting
+          </h4>
+
+          <a href="#">
+            <button class="demo-btn mt-3">Book a Demo</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section class="challenge-section py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left Image -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <img
+              src="../nuaavpic/challenges img.png"
+              class="img-fluid challenge-img"
+            />
+          </div>
+
+          <!-- Right Content -->
+          <div class="col-lg-6">
+            <p class="challenge-label">Challenges</p>
+
+            <ul class="challenge-list mt-5">
+              <li>
+                The client lacked a unified<br />
+                platform to manage and<br />
+                visualize assets, liabilities,<br />
+                positions, accounts, and<br />
+                shareholders.
+              </li>
+
+              <li class="mt-5">
+                Needed robust data insights with advanced visualization<br />
+                capabilities.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solution-section py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left Content -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <p class="solution-label">Solutions</p>
+
+            <ul class="solution-list">
+              <li>
+                Developed a web portal consolidating all financial information
+                into a user-friendly platform.
+              </li>
+
+              <li>
+                Created user-specific dashboards for a comprehensive financial
+                overview.
+              </li>
+
+              <li>
+                Enabled advanced data analysis features (slicing/dicing) for
+                in-depth insights.
+              </li>
+
+              <li>
+                Redesigned the UI for enhanced usability and integrated
+                multi-factor authentication for security.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Image -->
+          <div class="col-lg-6 text-lg-end">
+            <img
+              src="../nuaavpic/solutions img.png"
+              class="img-fluid solution-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="challenge-section py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left Image -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <img
+              src="../nuaavpic/technology img.png"
+              class="img-fluid technology-img"
+            />
+          </div>
+
+          <!-- Right Content -->
+          <div class="col-lg-6">
+            <p class="challenge-label">Technology Stack</p>
+
+            <ul class="technology-list mt-5">
+              <li>Frontend: React.js for a responsive interface.</li>
+              <li>
+                <br />
+                Backend: Node.js and Express.js for server-side operations.
+              </li>
+              <br />
+              <li>Database: MongoDB for scalable data storage.</li>
+              <br />
+              <li>Authentication: Auth0 for multi-factor authentication.</li>
+              <li>
+                <br />
+                Data Visualization: D3.js and Chart.js for interactive
+                visualizations.
+              </li>
+              <br />
+              <li>Hosting: AWS for scalable cloud infrastructure.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="implementation-section py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <p class="section-label">Implementation Details</p>
+
+            <ol class="implementation-list">
+              <li>
+                Requirement Gathering:<br />
+                Conducted interviews and<br />
+                workshops to understand needs.
+              </li>
+              <br />
+
+              <li>
+                Design: Created wireframes and<br />
+                prototypes; iterated based on<br />
+                feedback.
+              </li>
+              <br />
+
+              <li>
+                Development: Developed<br />
+                backend APIs, designed frontend,<br />
+                and integrated visualization tools.
+              </li>
+              <br />
+
+              <li>
+                Testing: Performed thorough<br />
+                testing and gathered client<br />
+                feedback.
+              </li>
+              <br />
+
+              <li>
+                Deployment: Deployed on AWS<br />
+                with CI/CD pipelines; provided<br />
+                training and documentation.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="challenge-section py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left Image -->
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <img
+              src="../nuaavpic/conclution img.png"
+              class="img-fluid challenge-img"
+            />
+          </div>
+
+          <!-- Right Content -->
+          <div class="col-lg-6">
+            <p class="challenge-label">Conclusion</p>
+
+            <h1 class="challenge-list mt-5 text-muted">
+              Nuaav created a centralized online portal that streamlined
+              financial management, enhanced security, and empowered users with
+              powerful data insights. The solution improved efficiency,
+              increased security, and elevated user satisfaction.
+            </h1>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container mt-5">
+      <div class="row align-items-center mt-5 g-5">
+        <div class="col-md-5">
+          <h4 class="text-info">More Case Studies</h4>
+          <h1 class="Accelerate">
+            Get insights into tech and business sphere of app development.
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <section class="blog-section py-5">
+      <div class="container my-5">
+        <div class="row align-items-stretch g-5">
+          <!-- Image -->
+          <div class="col-md-5">
+            <img src="../nuaavpic/MVP.png" class="img-fluid blog-img" />
+          </div>
+
+          <!-- Content -->
+          <div class="col-md-7 d-flex flex-column justify-content-between">
+            <div>
+              <h1 class="blog-title">
+                70% Reduction in Manual Effort, 40% Increase in Accuracy
+              </h1>
+
+              <p class="blog-desc">
+                The client struggled to manage their existing system as growing
+                data volumes and complex calculation logic made it increasingly
+                difficult to operate efficiently. Their Excel-based program
+                required extensive manual effort, which often led to errors and
+                slowed down operations. To overcome these challenges, the client
+                sought to automate.
+              </p>
+            </div>
+
+            <div class="blog-meta mt-auto d-flex align-items-center">
+              <span class="date">Jan 11, 2023</span>
+
+              <span class="tag ms-3">xyz services</span>
+
+              <a href="#" class="read-more ms-auto"> Read more → </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="blog-section py-5">
+      <div class="container my-5">
+        <div class="row align-items-stretch g-5">
+          <!-- Image -->
+          <div class="col-md-5">
+            <img src="../nuaavpic/bank.png" class="img-fluid blog-img" />
+          </div>
+
+          <!-- Content -->
+          <div class="col-md-7 d-flex flex-column justify-content-between">
+            <div>
+              <h1 class="blog-title">
+                25% Boost in Data Accuracy, 30% Increase in Operational
+                Efficiency
+              </h1>
+
+              <p class="blog-desc">
+                The client faced challenges in managing the growing number of
+                advisors through their existing application, which lacked the
+                capability to handle the increased complexity. As their advisor
+                base expanded, it became evident that the platform needed more
+                advanced analytics to provide deeper insights into advisor
+                performance.
+              </p>
+            </div>
+
+            <div class="blog-meta mt-auto d-flex align-items-center">
+              <span class="date">Jan 10, 2023</span>
+
+              <span class="tag ms-3">xyz services</span>
+
+              <a href="#" class="read-more ms-auto"> Read more → </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+
+    <div class="d-flex justify-content-end m-5">
+      <a href="#" class="case-btn">View all case studies</a>
+    </div>
+    <!-- <footer    /footer> -->
+    <div id="footer"></div>
+    <script>
+      function loadComponent(id, file) {
+        fetch(file)
+          .then((res) => res.text())
+          .then((data) => {
+            document.getElementById(id).innerHTML = data;
+          });
+      }
+
+      loadComponent("footer", "../footer.html");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>

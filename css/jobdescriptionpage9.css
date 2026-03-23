@@ -1,0 +1,160 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  background-color: #0b0f19;
+  color: #fff;
+}
+
+.job-details-section {
+  padding: 60px 0;
+  margin-top: 40px;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.job-type {
+  color: #9aa0a6;
+  font-size: 18px;
+}
+
+.job-header h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 10px 0;
+}
+
+.job-tags span {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #a6a6a6;
+  border: 1px solid #1f5075;
+}
+
+.tech-stack {
+  margin-top: 30px;
+  font-size: 16px;
+  color: #a6a6a6;
+}
+
+.apply-btn {
+  border: 1px solid #8d8d8d;
+  padding: 15px 25px;
+  border-radius: 30px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.apply-btn:hover {
+  background: #ffffff;
+  color: #000;
+}
+
+.job-content h4 {
+  margin-top: 45px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.job-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-top: 15px;
+  color: #a6a6a6;
+}
+
+.job-content ul {
+  margin-top: 10px;
+  padding-left: 18px;
+  color: #a6a6a6;
+}
+
+.job-content ul li {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #a6a6a6;
+}
+
+.bottom-btn {
+  margin-top: 40px;
+  display: inline-block;
+}
+/* ===== TABLET ===== */
+
+@media (max-width: 992px) {
+  .job-header h1 {
+    font-size: 3rem;
+  }
+
+  .apply-btn {
+    font-size: 18px;
+    padding: 12px 22px;
+  }
+
+  .job-content h4 {
+    font-size: 18px;
+  }
+
+  .job-content p,
+  .job-content ul li {
+    font-size: 15px;
+  }
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 576px) {
+  .job-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .job-header h1 {
+    font-size: 2rem;
+  }
+
+  .job-type {
+    font-size: 14px;
+  }
+
+  .job-tags span {
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .job-details-section {
+    padding: 40px 20px;
+  }
+
+  .apply-btn {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+
+  .job-content h4 {
+    font-size: 18px;
+  }
+
+  .job-content p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .job-content ul li {
+    font-size: 14px;
+  }
+
+  .mobile-hide {
+    display: none;
+  }
+}

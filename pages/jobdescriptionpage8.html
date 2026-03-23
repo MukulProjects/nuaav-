@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>nuaav</title>
+    <link rel="stylesheet" href="../css/jobdescriptionpage8.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <!-- header start -->
+    <div id="header"></div>
+    <script>
+      fetch("../header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+    </script>
+    <!-- header end -->
+    <section class="job-details-section">
+      <div class="container">
+        <div class="job-header mt-5">
+          <div>
+            <span class="job-type">Full-Time</span>
+            <h1>Enginering Manager - DE</h1>
+
+            <div class="job-tags">
+              <span>Hybrid, Noida, India</span>
+            </div>
+
+            <p class="tech-stack">
+              Engineering manager OR J2EE OR AI/ML OR Scala OR Kubernetes, Data
+              Engineering OR SQL OR NoSQL OR Azure, Backend OR FullStack OR
+              Kafka
+            </p>
+          </div>
+
+          <div class="mt-5">
+            <a href="#" class="apply-btn">Apply Now</a>
+          </div>
+        </div>
+
+        <div class="job-content">
+          <h4>Role Overview</h4>
+          <p>
+            As Engineering Manager – Data Engineering at Nuaav, you will lead a
+            talented team of data engineers focused on architecting and
+            delivering enterprise-grade, scalable data platforms on Microsoft
+            Azure. This role demands deep expertise in Azure cloud services and
+            Python programming, combined with strong leadership skills to drive
+            technical strategy, team growth, and execution of robust data
+            infrastructures.
+          </p>
+
+          <h4>Key Responsibilities</h4>
+
+          <h4>Required Skills</h4>
+
+          <h4>Tools / Tech Stack</h4>
+          <p>
+            Education - B.E./B.Tech/M.Tech/MCA in Computer Science, Information
+            Technology, or a related field
+          </p>
+
+          <h4>Shift / Timing</h4>
+          <p>Regular</p>
+
+          <h4>Experience Range</h4>
+          <p>8 – 12 yrs</p>
+
+          <h4>Open Positions</h4>
+          <p>4</p>
+
+          <a href="#" class="apply-btn bottom-btn">Apply Now</a>
+        </div>
+      </div>
+    </section>
+    <!-- <footer    /start> -->
+    <div id="footer"></div>
+    <script>
+      function loadComponent(id, file) {
+        fetch(file)
+          .then((res) => res.text())
+          .then((data) => {
+            document.getElementById(id).innerHTML = data;
+          });
+      }
+      //    <!-- <footer    /end> -->
+
+      loadComponent("footer", "../footer.html");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>

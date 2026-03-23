@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>nuaav</title>
+    <link rel="stylesheet" href="../css/contactpage2.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <!-- header start -->
+    <div id="header"></div>
+    <script>
+      fetch("../header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+    </script>
+    <!-- header end -->
+    <section class="career-section1 py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-9">
+            <h5 class="career-title1">
+              Let's build<br /><span class="text-primary"> greatness</span>
+              <br />
+              together
+            </h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container">
+        <div class="row">
+          <!-- Left Contact Info -->
+          <div class="col-md-5 contact-info">
+            <p>hello@sightdeveloper.com</p>
+            <p>(123) 456-789</p>
+            <p>
+              0392 Dakota Bridge, North Herminio<br />
+              Vermont, 67358
+            </p>
+          </div>
+
+          <!-- Right Content -->
+          <div class="col-md-7 contact-form-area">
+            <h1 class="contact-heading">
+              We're here to bring your<br class="desktop-br" />
+              concept to life, manage your<br class="desktop-br" />
+              ongoing project, or expand<br class="desktop-br" />
+              your existing development<br class="desktop-br" />
+              team.
+            </h1>
+
+            <form>
+              <div class="row mb-5">
+                <div class="col-md-6 form-group">
+                  <input type="text" name="name" placeholder="Name*" required />
+                </div>
+
+                <div class="col-md-6 form-group">
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Email*"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-12 form-group">
+                  <textarea
+                    name="project_info"
+                    rows="4"
+                    placeholder="Project Information*"
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="col-md-12 mb-5">
+                  <button type="submit" class="send-btn">Send Inquiry</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <footer    /start> -->
+    <div id="footer"></div>
+    <script>
+      function loadComponent(id, file) {
+        fetch(file)
+          .then((res) => res.text())
+          .then((data) => {
+            document.getElementById(id).innerHTML = data;
+          });
+      }
+      //    <!-- <footer    /end> -->
+
+      loadComponent("footer", "../footer.html");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>

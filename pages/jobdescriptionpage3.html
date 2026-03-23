@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>nuaav</title>
+    <link rel="stylesheet" href="../css/jobdescriptionpage3.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <!-- header start -->
+    <div id="header"></div>
+    <script>
+      fetch("../header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+    </script>
+    <!-- header end -->
+    <section class="job-details-section">
+      <div class="container">
+        <div class="job-header mt-5">
+          <div>
+            <span class="job-type">Full-Time</span>
+            <h1>Senior Data Engineering 2</h1>
+
+            <div class="job-tags">
+              <span>Hybrid, Noida, India</span>
+            </div>
+
+            <p class="tech-stack">
+              Snowflake OR Snowflake SQL, Python, SQL Server OR SQL Refactoring
+              OR Migration
+            </p>
+          </div>
+
+          <div class="mt-5">
+            <a href="#" class="apply-btn">Apply Now</a>
+          </div>
+        </div>
+
+        <div class="job-content">
+          <h4>Role Overview</h4>
+          <p>
+            We are looking for an experienced Data Engineer with strong
+            expertise in Snowflake and/or Greenplum, and hands-on experience in
+            data pipeline development, SQL optimization, and cloud migration
+            projects.You will work on end-to-end data modernization initiatives,
+            including Greenplum → Snowflake migrations, ETL/ELT development,
+            performance tuning, and automated data-processing workflows.This is
+            a high-impact role where you will collaborate with architects,
+            product teams, and clients to build secure, scalable, and efficient
+            data ecosystems.
+          </p>
+
+          <h4>Key Responsibilities</h4>
+          <p>
+            Snowflake & Greenplum EngineeringDesign, develop, and optimize
+            Snowflake objects—tables, views, stored procedures, tasks, streams,
+            Snowpipe, COPY pipelines.Migrate existing logic from Greenplum /
+            Hadoop / SQL Server / Oracle into Snowflake stored procedures and
+            scripts.Support end-to-end migration cycles: schema migration, code
+            refactoring, unit testing, data validation, performance tuning.Data
+            Pipelines & ETL/ELTBuild and maintain ETL/ELT workflows using tools
+            such as SSIS, Matillion, Talend, AWS Glue, or custom
+            Python/SQL-based pipelines.Work on ingestion frameworks extracting
+            data from relational, NoSQL, and cloud sources into
+            Snowflake/Redshift/S3.Implement automation routines, pipeline
+            orchestration, and job monitoring using Control-M, Lambda, or
+            Azure/AWS DevOps.Data Optimization & Engineering Best PracticesTune
+            and optimize complex SQL queries using Snowflake Query Profile,
+            CTEs, dynamic SQL, clustering, partitioning, and caching
+            techniques.Conduct data validation between legacy
+            (Greenplum/Hadoop/Oracle) and target Snowflake environments.Ensure
+            data quality, performance, and reliability across all
+            pipelines.Collaboration & DeliveryWork closely with architects,
+            analysts, and stakeholders to understand data requirements and
+            translate them into scalable solutions.Contribute to cloud
+            modernization initiatives, POCs, and performance
+            benchmarking.Support DevOps practices using Git-based version
+            control, CI/CD, automated deployments, and environment migration.
+          </p>
+
+          <h4>Required Skills</h4>
+          <p>
+            Core Technical Expertise<br />
+            Strong hands-on experience with Snowflake (must have) including:<br />
+            Stored procedures, UDFs, tasks, streams <br />Time Travel, Cloning,
+            Fail-safe<br />
+            Snowpipe, COPY INTO, Staging & Data Loading<br />
+            Query optimization & profiling<br />
+            Experience with Greenplum, PostgreSQL, or equivalent MPP systems.<br />
+            Strong SQL development skills and ability to troubleshoot and
+            optimize large-scale queries.<br />
+            Experience with ETL tools: SSIS, Matillion, Talend, AWS Glue,
+            Informatica, or similar.<br />
+            Cloud experience (AWS/Azure) with S3 buckets, Lambda, Redshift, or
+            Azure equivalents.
+          </p>
+          <h4>Tools / Tech Stack</h4>
+          <p>
+            Education - B.E./B.Tech/M.Tech/MCA in Computer Science, Information
+            Technology, or a related field
+          </p>
+
+          <h4>Shift / Timing</h4>
+          <p>Regular</p>
+
+          <h4>Experience Range</h4>
+          <p>2 – 4 yrs</p>
+
+          <h4>Open Positions</h4>
+          <p>4</p>
+
+          <a href="#" class="apply-btn bottom-btn">Apply Now</a>
+        </div>
+      </div>
+    </section>
+    <!-- <footer    /start> -->
+    <div id="footer"></div>
+    <script>
+      function loadComponent(id, file) {
+        fetch(file)
+          .then((res) => res.text())
+          .then((data) => {
+            document.getElementById(id).innerHTML = data;
+          });
+      }
+      //    <!-- <footer    /end> -->
+
+      loadComponent("footer", "../footer.html");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>

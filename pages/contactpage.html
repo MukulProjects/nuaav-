@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>nuaav</title>
+    <link rel="stylesheet" href="../css/contactpage.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <!-- header start -->
+    <div id="header"></div>
+    <script>
+      fetch("../header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+    </script>
+    <!-- header end -->
+
+    <section class="career-section1 py-5">
+      <div class="container">
+        <div class="row companies">
+          <div class="col-lg-9">
+            <h5 class="career-title1">Build Your Future with NUAAV</h5>
+
+            <p class="career-desc1">
+              We help companies design, build and scale digital products with
+              deep expertise<br />
+              in product engineering, data systems, AI and UX.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="career-section">
+      <div class="container">
+        <div class="career-box">
+          <div class="row align-items-center mx-3 mb-4 mt-5">
+            <div class="col-md-6">
+              <h2 class="career-title">
+                Explore Exciting Career<br />
+                Opportunities
+              </h2>
+              <a href="#" class="btn btn-vacancy mt-4">VIEW ALL VACANCIES →</a>
+            </div>
+
+            <div class="col-md-6 text-md-start">
+              <p class="career-text">
+                Join our team of talented professionals and take<br />
+                your career to new heights. Explore the perfect<br />
+                opportunity that matches your skills and ambitions.<br />
+                Browse through our current vacancies and apply<br />
+                today.
+              </p>
+            </div>
+          </div>
+
+          <div class="job-list m-5">
+            <div class="job-item mt-4">
+              <div>
+                <span class="job-tag">INDIA, NOIDA</span>
+                <h2>DevOps Engineer</h2>
+                <p>Develop data tools and data store growth</p>
+              </div>
+              <a href="#">DETAILS →</a>
+            </div>
+
+            <div class="job-item">
+              <div>
+                <span class="job-tag">INDIA, NOIDA</span>
+                <h2>Senior Data Engineer 2</h2>
+                <p>Design and implement digital marketing campaigns</p>
+              </div>
+              <a href="#">DETAILS →</a>
+            </div>
+
+            <div class="job-item">
+              <div>
+                <span class="job-tag">INDIA, NOIDA</span>
+                <h2>Senior Data Engineer 3</h2>
+                <p>Create marketing strategies and campaigns</p>
+              </div>
+              <a href="#">DETAILS →</a>
+            </div>
+
+            <div class="job-item">
+              <div>
+                <span class="job-tag">INDIA, NOIDA</span>
+                <h2>Senior AI</h2>
+                <p>Create marketing strategies and campaigns</p>
+              </div>
+              <a href="#">DETAILS →</a>
+            </div>
+
+            <div class="job-item">
+              <div>
+                <span class="job-tag">INDIA, NOIDA</span>
+                <h2>SDET</h2>
+                <p>Create marketing strategies and campaigns</p>
+              </div>
+              <a href="#">DETAILS →</a>
+            </div>
+
+            <div class="job-item">
+              <div>
+                <span class="job-tag">INDIA, NOIDA</span>
+                <h2>Tech Lead</h2>
+                <p>Create marketing strategies and campaigns</p>
+              </div>
+              <a href="#">DETAILS →</a>
+            </div>
+
+            <div class="job-item">
+              <div>
+                <span class="job-tag">INDIA, NOIDA</span>
+                <h2>Engineering</h2>
+                <p>Create marketing strategies and campaigns</p>
+              </div>
+              <a href="#">DETAILS →</a>
+            </div>
+
+            <div class="job-item">
+              <div>
+                <span class="job-tag">INDIA, NOIDA</span>
+                <h2>Full Stack Data Engineer</h2>
+                <p>Create marketing strategies and campaigns</p>
+              </div>
+              <a href="#">DETAILS →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <footer    /start> -->
+    <div id="footer"></div>
+    <script>
+      function loadComponent(id, file) {
+        fetch(file)
+          .then((res) => res.text())
+          .then((data) => {
+            document.getElementById(id).innerHTML = data;
+          });
+      }
+      //    <!-- <footer    /end> -->
+
+      loadComponent("footer", "../footer.html");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/scroll.js"></script>
+  </body>
+</html>
